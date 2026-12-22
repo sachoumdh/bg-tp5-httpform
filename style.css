@@ -216,3 +216,67 @@ body{
 .button{
     text-align: center;
 }
+
+/* Frequency Slider */
+.frequency-control {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Slider Style */
+.frequency-control input[type="range"] {
+    flex: 1;
+    accent-color: #FF2A4A;
+    cursor: pointer;
+}
+
+/* Frequency Number */
+.frequency-value {
+    background-color: #FF2A4A;
+    color: white;
+    font-weight: bold;
+    padding: 10px 28px;
+    border-radius: 20px;
+}
+
+/* Color Picker Style */
+.champ input[type="color"] {
+    width: 95px;
+    height: 45px;
+    padding: 3px;
+    border: 2px solid #ddd;
+    border-radius: 7px;
+    cursor: pointer;
+}
+/* File inputs */
+.champ-full input[type="file"] {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px;
+    border: 2px dashed #ddd;
+    border-radius: 7px;
+    background-color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Textarea */
+.champ-full textarea {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 120px;
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 7px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    resize: vertical;
+}
+
+/* Sponsorship message */
+.parrainage {
+    margin-left: 10px;
+    color: #777;
+    font-size: 13px;
+}

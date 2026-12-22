@@ -220,6 +220,47 @@
                     <h2>
                         <span class="dispo-icon">📅</span> Disponibilité et préférence
                     </h2>
+                    <div class="form-grid">
+                      <!-- Semaine préférée -->
+
+                        <!-- chapitre 5 slide de reference 82 (principe de saisie) -->
+                        <div class="champ">
+                            <label for="semaine">Semaine préférée :</label>
+                            <input type="week" id="semaine" name="semaine">
+                        </div>
+
+                        <!-- Horaire préféré -->
+                        <div class="champ">
+                            <label for="horaire">Horaire préféré :</label>
+                            <input type="time" id="horaire" name="horaire">
+                        </div>
+
+                        <!-- Première séance souhaitée -->
+                        <div class="champ-full">
+                            <label for="premiere-seance">Première séance souhaitée :</label>
+                            <input type="datetime-local" id="premiere-seance" name="premiere-seance">
+                        </div>
+
+                        <!-- Fréquence actuelle -->
+                        <div class="champ-full">
+                            <label for="frequence">
+                                À quelle fréquence allez-vous au cinéma actuellement ?
+                            </label>
+
+                            <div class="frequency-control">
+                               <input type="range" id="frequence" name="frequence" min="0" max="20" value="4">
+                               <span class="frequency-value">4</span>
+                               <span>fois/mois</span>
+                            </div>
+                        </div>
+
+
+                        <!-- Couleur de la carte -->
+                         <div class="champ">
+                            <label for="couleur">Couleur de votre carte de membre :</label>
+                            <input type="color" id="couleur" name="couleur" value="#e9454d">
+                         </div>
+                    </div>
                 </div>
 
                 <!-- 5th form section -->
@@ -227,6 +268,41 @@
                     <h2>
                         <span class="doc-icon">📎</span> Documents et informations complémentaires
                     </h2>
+
+                    <div class="form-grid">
+                        <!-- Identity photo -->
+                        <!-- chapitre 5 slide - Fichier -->
+                        <div class="champ-full">
+                          <label for="photo">Photo d'identité (pour la carte) :</label>
+                          <input type="file" id="photo" name="photo" accept="image/*">
+                        </div>
+
+                        <!-- Student certificate -->
+                        <!-- chapitre 5  slide  85 - Fichier -->
+                        <div class="champ-full">
+                            <label for="justificatif">
+                                Justificatif étudiant (optionnel, -20% sur l'abonnement) :
+                            </label>
+                            <input type="file" id="justificatif" name="justificatif" accept=".pdf,.jpg,.jpeg,.png">
+                        </div>
+
+                        <!-- Cinema passion -->
+                        <!-- chapitre 5 slide  82 - Grande surface de saisie -->
+                        <div class="champ-full">
+                            <label for="passion">
+                                Parlez-nous de votre passion pour le cinéma :
+                            </label>
+                            <textarea type="text" id="passion" name="passion" placeholder="Quel est votre film préféré ? Pourquoi aimez-vous le cinéma ? Des suggestions pour le club ?"></textarea>
+                        </div>
+
+                        <!-- Sponsorship information -->
+                        <div class="champ-full">
+                            <p class="parrainage">
+                                Code de parrainage appliqué automatiquement
+                            </p>
+                        </div>
+
+                    </div>
                 </div>
 
                 <div class="button">
