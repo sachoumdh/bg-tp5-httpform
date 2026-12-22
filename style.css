@@ -229,6 +229,7 @@ body{
     flex: 1;
     accent-color: #FF2A4A;
     cursor: pointer;
+    margin-top: -15px;
 }
 
 /* Frequency Number */
@@ -254,9 +255,9 @@ body{
     box-sizing: border-box;
     width: 100%;
     padding: 12px;
-    border: 2px dashed #ddd;
+    border: 2px dashed #ccc;
     border-radius: 7px;
-    background-color: white;
+    background-color: #F2EDED;
     font-size: 14px;
     cursor: pointer;
 }
